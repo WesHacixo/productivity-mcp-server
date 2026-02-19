@@ -16,6 +16,6 @@
   "license": "MIT",
   "devDependencies": {
     "@anthropic-ai/mcpb": "^2.1.2",
-    "@modelcontextprotocol/sdk": "^1.25.1"
+    "@modelcontextprotocol/sdk": "^1.26.0"
   }
 }
